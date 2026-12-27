@@ -73,7 +73,7 @@ public class Timetable {
 
         for (Map<TimeOfDay, List<TrainingSession>> sessionMap : timetable.values()) {
             for (List<TrainingSession> sessions : sessionMap.values()) {
-                for(TrainingSession session : sessions) {
+                for (TrainingSession session : sessions) {
                     Coach coach = session.getCoach();
                     if (!countByCoachesMap.containsKey(coach)) {
                         countByCoachesMap.put(coach, 1);
