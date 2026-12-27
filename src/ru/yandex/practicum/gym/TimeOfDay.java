@@ -1,42 +1,37 @@
 package ru.yandex.practicum.gym;
 
-import java.util.Objects;
-
-public class TimeOfDay implements Comparable<TimeOfDay> {
+/**
+ * Класс для времени тренировки (часы и минуты).
+ */
+public class TimeOfDay {
 
     //часы (от 0 до 23)
-    private int hours;
+    private final int hours;
     //минуты (от 0 до 59)
-    private int minutes;
+    private final int minutes;
 
+    /**
+     * Конструктор класса.
+     * @param hours Часы.
+     * @param minutes Минуты.
+     */
     public TimeOfDay(int hours, int minutes) {
         this.hours = hours;
         this.minutes = minutes;
     }
 
-    @Override
-    public int compareTo(TimeOfDay o) {
-        if (hours != o.hours) return hours - o.hours;
-        return minutes - o.minutes;
-    }
-
-    @Override
-    public boolean equals(Object o) {
-        if (this == o) return true;
-        if (o == null || getClass() != o.getClass()) return false;
-        TimeOfDay timeOfDay = (TimeOfDay) o;
-        return hours == timeOfDay.hours && minutes == timeOfDay.minutes;
-    }
-
-    @Override
-    public int hashCode() {
-        return Objects.hash(hours, minutes);
-    }
-
+    /**
+     * Геттер для часов.
+     * @return часы.
+     */
     public int getHours() {
         return hours;
     }
 
+    /**
+     * Геттер для минут.
+     * @return Минуты.
+     */
     public int getMinutes() {
         return minutes;
     }

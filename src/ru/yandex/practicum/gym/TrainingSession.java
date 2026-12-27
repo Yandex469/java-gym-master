@@ -1,16 +1,28 @@
 package ru.yandex.practicum.gym;
 
+import ru.yandex.practicum.gym.enums.DayOfWeek;
+
+/**
+ * Класс "Тренировка".
+ */
 public class TrainingSession {
 
     //группа
-    private Group group;
+    private final Group group;
     //тренер
-    private Coach coach;
+    private final Coach coach;
     //день недели
-    private DayOfWeek dayOfWeek;
+    private final DayOfWeek dayOfWeek;
     //время начала занятия
-    private TimeOfDay timeOfDay;
+    private final TimeOfDay timeOfDay;
 
+    /**
+     * Конструктор класса.
+     * @param group Группа.
+     * @param coach Тренер.
+     * @param dayOfWeek День недели.
+     * @param timeOfDay Время.
+     */
     public TrainingSession(Group group, Coach coach, DayOfWeek dayOfWeek, TimeOfDay timeOfDay) {
         this.group = group;
         this.coach = coach;
@@ -18,18 +30,34 @@ public class TrainingSession {
         this.timeOfDay = timeOfDay;
     }
 
+    /**
+     * Геттер группы.
+     * @return Группа.
+     */
     public Group getGroup() {
         return group;
     }
 
+    /**
+     * Геттер тренера.
+     * @return Тренер.
+     */
     public Coach getCoach() {
         return coach;
     }
 
+    /**
+     * Геттер дня недели.
+     * @return День недели.
+     */
     public DayOfWeek getDayOfWeek() {
         return dayOfWeek;
     }
 
+    /**
+     * Геттер времени.
+     * @return Время.
+     */
     public TimeOfDay getTimeOfDay() {
         return timeOfDay;
     }
