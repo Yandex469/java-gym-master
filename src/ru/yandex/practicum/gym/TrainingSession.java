@@ -5,6 +5,7 @@ import lombok.AllArgsConstructor;
 import lombok.experimental.FieldDefaults;
 import lombok.Getter;
 import lombok.AccessLevel;
+
 /**
  * Класс "Тренировка".
  */
