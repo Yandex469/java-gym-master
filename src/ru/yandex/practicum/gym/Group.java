@@ -1,28 +1,23 @@
 package ru.yandex.practicum.gym;
 
+
+import ru.yandex.practicum.gym.enums.Age;
+import lombok.AccessLevel;
+import lombok.Getter;
+import lombok.experimental.FieldDefaults;
+import lombok.AllArgsConstructor;
+
+/**
+ * Класс "Группа".
+ */
+@Getter
+@FieldDefaults(level = AccessLevel.PRIVATE, makeFinal = true)
+@AllArgsConstructor
 public class Group {
     //название группы
-    private String title;
+    String title;
     //тип (взрослая или детская)
-    private Age age;
+    Age age;
     //длительность (в минутах)
-    private int duration;
-
-    public Group(String title, Age age, int duration) {
-        this.title = title;
-        this.age = age;
-        this.duration = duration;
-    }
-
-    public String getTitle() {
-        return title;
-    }
-
-    public Age getAge() {
-        return age;
-    }
-
-    public int getDuration() {
-        return duration;
-    }
+    int duration;
 }

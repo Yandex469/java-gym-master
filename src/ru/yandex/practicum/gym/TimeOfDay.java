@@ -1,43 +1,19 @@
 package ru.yandex.practicum.gym;
 
-import java.util.Objects;
+import lombok.AccessLevel;
+import lombok.AllArgsConstructor;
+import lombok.experimental.FieldDefaults;
+import lombok.Getter;
 
-public class TimeOfDay implements Comparable<TimeOfDay> {
-
+/**
+ * Класс для времени тренировки (часы и минуты).
+ */
+@Getter
+@AllArgsConstructor
+@FieldDefaults(level = AccessLevel.PRIVATE, makeFinal = true)
+public class TimeOfDay {
     //часы (от 0 до 23)
-    private int hours;
+    int hours;
     //минуты (от 0 до 59)
-    private int minutes;
-
-    public TimeOfDay(int hours, int minutes) {
-        this.hours = hours;
-        this.minutes = minutes;
-    }
-
-    @Override
-    public int compareTo(TimeOfDay o) {
-        if (hours != o.hours) return hours - o.hours;
-        return minutes - o.minutes;
-    }
-
-    @Override
-    public boolean equals(Object o) {
-        if (this == o) return true;
-        if (o == null || getClass() != o.getClass()) return false;
-        TimeOfDay timeOfDay = (TimeOfDay) o;
-        return hours == timeOfDay.hours && minutes == timeOfDay.minutes;
-    }
-
-    @Override
-    public int hashCode() {
-        return Objects.hash(hours, minutes);
-    }
-
-    public int getHours() {
-        return hours;
-    }
-
-    public int getMinutes() {
-        return minutes;
-    }
+    int minutes;
 }
